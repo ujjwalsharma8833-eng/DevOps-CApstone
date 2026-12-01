@@ -1,7 +1,7 @@
 # CloudLedger — End-to-End DevOps Automation Platform (ENSP461 Capstone)
 
-**Student:** Akash (`2301730184`)  
-**Repository:** https://github.com/Akash2347/devops-capstone  
+**Student:** Ujjwal Sharm(2301730197)
+**Repository:** https://github.com/ujjwalsharma8833-eng/DevOps-CApstone/
 **Domain Application:** CloudLedger — FinTech Payment & Transaction Ledger Microservice  
 **Environment:** Ubuntu 24.04 LTS (WSL2) | Docker | Kubernetes (Minikube) | Terraform | Ansible | Prometheus | HashiCorp Vault | Trivy
 
